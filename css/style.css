@@ -1,4 +1,3 @@
-/* ---------------- GLOBAL RESET ---------------- */
 * {
   margin: 0;
   padding: 0;
@@ -11,8 +10,6 @@ body {
   padding: 30px;
   color: #222;
 }
-
-/* ---------------- HEADER ---------------- */
 
 h1 {
   display: flex;
@@ -36,8 +33,6 @@ h1 span button:hover {
   background: #1e6fe0;
 }
 
-/* ---------------- CURRENCY SELECT ---------------- */
-
 #currency-selector {
   padding: 8px 12px;
   border-radius: 8px;
@@ -45,8 +40,6 @@ h1 span button:hover {
   margin-bottom: 15px;
   font-weight: 600;
 }
-
-/* ---------------- TOP STATS ROW ---------------- */
 
 .top-stats {
   display: grid;
@@ -81,16 +74,12 @@ h1 span button:hover {
   font-size: 1.5rem;
 }
 
-/* ---------------- MAIN DASHBOARD GRID ---------------- */
-
 .dashboard-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 32px;
   align-items: start;
 }
-
-/* ---------------- FORM CARD ---------------- */
 
 form {
   background: white;
@@ -106,7 +95,6 @@ form input {
   border: 1px solid #ccc;
 }
 
-/* Disabled salary input */
 input:disabled {
   background: #f3f3f3;
   cursor: not-allowed;
@@ -116,7 +104,6 @@ input#total-salary:disabled {
   outline: 2px dashed #ff5c5c;
 }
 
-/* Buttons */
 
 .salary-btns {
   display: flex;
@@ -138,7 +125,6 @@ form button:hover {
   background: #219150;
 }
 
-/* Edit */
 
 #edit-salary {
   background: #f2994a;
@@ -148,7 +134,6 @@ form button:hover {
   background: #d98236;
 }
 
-/* Reset */
 
 #resetBtn {
   background: #eb5757;
@@ -157,8 +142,6 @@ form button:hover {
 #resetBtn:hover {
   background: #c94141;
 }
-
-/* Disabled */
 
 button:disabled {
   background: #ccc !important;
@@ -169,8 +152,6 @@ button:disabled {
 button:disabled:hover {
   background: #ccc !important;
 }
-
-/* ---------------- TABLE CARD ---------------- */
 
 .table-box {
   display: flex;
@@ -203,8 +184,6 @@ tfoot {
   font-weight: bold;
 }
 
-/* Delete icon */
-
 .delete-btn {
   background: transparent;
   border: none;
@@ -216,16 +195,12 @@ tfoot {
   transform: scale(1.2);
 }
 
-/* ---------------- CHART CARD ---------------- */
-
 .chart-wrapper {
   background: white;
   padding: 22px;
   border-radius: 16px;
   box-shadow: 0 6px 14px rgba(0,0,0,0.08);
 }
-
-/* ---------------- RESPONSIVE ---------------- */
 
 @media (max-width: 1100px) {
   .dashboard-grid {

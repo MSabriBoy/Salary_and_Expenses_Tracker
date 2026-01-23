@@ -132,16 +132,13 @@ downloadBtn.addEventListener("click", () => {
     const remaining = totalSalary - totalExpenseValue;
     const warningLimit = totalSalary * 0.10;
 
-    // Currency text safe for PDF
     const pdfCurrency =
         currentCurrency === "INR" ? "Rs" : currentCurrency;
 
-    // ---------------- TITLE ----------------
     doc.setFontSize(18);
     doc.setTextColor(0, 0, 0);
     doc.text("Expense Report", 14, 20);
 
-    // ---------------- SUMMARY ----------------
     doc.setFontSize(12);
 
     const salaryConverted = (totalSalary * currentRate).toFixed(2);
@@ -151,19 +148,16 @@ downloadBtn.addEventListener("click", () => {
     doc.text(`Total Salary: ${pdfCurrency} ${salaryConverted}`, 14, 35);
     doc.text(`Total Expenses: ${pdfCurrency} ${expenseConverted}`, 14, 43);
 
-    // Remaining Balance color logic
     if (remaining <= warningLimit) {
-        doc.setTextColor(255, 0, 0); // RED
+        doc.setTextColor(255, 0, 0); 
     } else {
-        doc.setTextColor(0, 0, 0); // BLACK
+        doc.setTextColor(0, 0, 0); 
     }
 
     doc.text(`Remaining Balance: ${pdfCurrency} ${remainingConverted}`, 14, 51);
 
-    // Reset color back to black
     doc.setTextColor(0, 0, 0);
 
-    // ---------------- TABLE ----------------
 
     const tableBody = expenses.map((exp, index) => [
         index + 1,
@@ -217,9 +211,8 @@ async function getConversionRate(toCurrency) {
         );
         const data = await res.json();
 
-        // rate for required currency
         const rate = data.rates[toCurrency];
-        return rate; // e.g., 0.012
+        return rate; 
     } catch (error) {
         console.error("Conversion API error:", error);
         return null;
