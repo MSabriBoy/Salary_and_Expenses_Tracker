@@ -4,6 +4,9 @@ A modern, responsive web application to manage income, track expenses, visualize
 
 Built using **HTML, CSS, and Vanilla JavaScript**, with Chart.js for data visualization, jsPDF for report generation, and a live currency-conversion API.
 
+## 🔗 Live Demo
+https://msabriboy.github.io/Salary_and_Expenses_Tracker/
+
 ## 📌 Overview
 
 This project enables users to:
@@ -53,7 +56,24 @@ All data is stored locally in the browser using **LocalStorage**.
 
 ## 📸 Screenshots
 
-
+<p align="center">
+    <img src="./screenshorts/dashboard1.jpeg" width="700"/>
+</p>
+<p align="center">
+    <img src="./screenshorts/dashboard2.jpeg" width="700"/>
+</p>
+<p align="center">
+    <img src="./screenshorts/dashboard3.jpeg" width="700"/>
+</p>
+<p align="center">
+    <img src="./screenshorts/dashboard4.jpeg" width="700"/>
+</p>
+<p align="center">
+    <img src="./screenshorts/pdf_output1.png" width="700"/>
+</p>
+<p align="center">
+    <img src="./screenshorts/pdf_output2.png" width="700"/>
+</p>
 
 ## ▶️ Running the Project Locally
 
