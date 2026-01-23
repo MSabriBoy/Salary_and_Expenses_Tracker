@@ -1,0 +1,238 @@
+/* ---------------- GLOBAL RESET ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  padding: 30px;
+  color: #222;
+}
+
+/* ---------------- HEADER ---------------- */
+
+h1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 2.1rem;
+}
+
+h1 span button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2f80ed;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+h1 span button:hover {
+  background: #1e6fe0;
+}
+
+/* ---------------- CURRENCY SELECT ---------------- */
+
+#currency-selector {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* ---------------- TOP STATS ROW ---------------- */
+
+.top-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin: 20px 0 32px;
+}
+
+.stat-card {
+  background: white;
+  padding: 14px 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+#expense-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+#expense-card strong {
+  font-size: 1.5rem;
+}
+
+/* ---------------- MAIN DASHBOARD GRID ---------------- */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+/* ---------------- FORM CARD ---------------- */
+
+form {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+form input {
+  padding: 9px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Disabled salary input */
+input:disabled {
+  background: #f3f3f3;
+  cursor: not-allowed;
+}
+
+input#total-salary:disabled {
+  outline: 2px dashed #ff5c5c;
+}
+
+/* Buttons */
+
+.salary-btns {
+  display: flex;
+  gap: 10px;
+  margin: 8px 0 14px;
+}
+
+form button {
+  padding: 8px 16px;
+  border-radius: 7px;
+  border: none;
+  background: #27ae60;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #219150;
+}
+
+/* Edit */
+
+#edit-salary {
+  background: #f2994a;
+}
+
+#edit-salary:hover {
+  background: #d98236;
+}
+
+/* Reset */
+
+#resetBtn {
+  background: #eb5757;
+}
+
+#resetBtn:hover {
+  background: #c94141;
+}
+
+/* Disabled */
+
+button:disabled {
+  background: #ccc !important;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+button:disabled:hover {
+  background: #ccc !important;
+}
+
+/* ---------------- TABLE CARD ---------------- */
+
+.table-box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+table {
+  background: white;
+  border-collapse: collapse;
+  width: 100%;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+thead {
+  background: #2f80ed;
+  color: white;
+}
+
+th,
+td {
+  padding: 11px;
+  text-align: left;
+}
+
+tfoot {
+  background: #f2f2f2;
+  font-weight: bold;
+}
+
+/* Delete icon */
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+/* ---------------- CHART CARD ---------------- */
+
+.chart-wrapper {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 1100px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .top-stats {
+    grid-template-columns: 1fr;
+  }
+}

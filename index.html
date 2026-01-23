@@ -1,0 +1,81 @@
+<!-- Dashboard of Salary and Expenses tracker -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+    <h1>Salary and Expense Tracker <span> <button id="download-report">Download Report</button></span></h1>
+
+    <select id="currency-selector">
+        <option value="INR" selected>INR (₹)</option>
+        <option value="USD">$ USD</option>
+        <option value="EUR">€ EUR</option>
+
+    </select>
+<div class="top-stats">
+    <div class="stat-card" id="salary-card">
+    <p id="show-salary">Total Salary = 0</p>
+    </div>
+    <div class="stat-card" id="remaining-card">
+    <p id="remaining-amount">Remaining Balance = 0</p>
+  </div>
+
+  <div class="stat-card" id="expense-card">
+    <p>Total Expenses</p>
+    <strong id="total-expenses">0</strong>
+  </div>
+
+</div>
+    <div class="dashboard-grid">
+        <form>
+            Total Salary:
+            <input type="number" name="total-salary" id="total-salary" placeholder="Enter Total Salary"><br>
+            <div class="salary-btns">
+                <button id="add-salary">Add</button>
+                <button id="edit-salary">Edit</button>
+            </div>
+            Expense Name:
+            <input type="text" name="expense-name" id="expense-name" placeholder="Enter Expense Name" required><br><br>
+            Expense Amount:
+            <input type="number" name="expense-amount" id="expense-amount" placeholder="Enter Expense Amout"
+                required><br><br>
+            <button id="resetBtn">Reset All</button>
+            <button id="submit-btn">Submit</button><br><br>
+        </form>
+
+        <div class="table-box">
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th style="text-align:left;">Expenses</th>
+                        <th style="text-align:left;">Amount</th>
+                        <th id="trash-th">Trash</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                </tbody>
+             
+            </table>
+        </div>
+
+
+        <div class="chart-wrapper">
+            <canvas id="expenseChart"></canvas>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="https://unpkg.com/jspdf@latest/dist/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
